@@ -1,0 +1,295 @@
+.continer {
+  max-width: 1500px;
+  padding: 0px 30px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+.w-full {
+  width: 100%;
+}
+
+@font-face {
+  font-family: 'Aeonik';
+  src: url('/assests/font/AeonikTRIAL-Regular.otf') format('otf'),
+    url('fonts/Aeonik.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+body {
+  font-family: 'Aeonik', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.ff-aeonik {
+  font-family: 'Aeonik';
+}
+
+/* text */
+.text-white {
+  color: #ffffff !important;
+}
+.text-black {
+  color: #000000;
+}
+.text-balck-light {
+  color: #374151;
+}
+
+.bg-white {
+  background-color: #ffffff;
+}
+.bg-blue {
+  background-color: #160959;
+}
+
+.border-b {
+  border-bottom: 1.5px solid #13409c;
+}
+.border-b-2 {
+  border-bottom: 1.5px solid #60646d29;
+}
+.border-blue {
+  border: 1px solid #160959;
+}
+.text-14 {
+  font-size: 14px;
+}
+/* padding */
+.px-20 {
+  padding: 8px 20px;
+}
+.p-20 {
+  padding: 20px;
+}
+
+.gap-20 {
+  gap: 20px;
+}
+.gap-row {
+  row-gap: 10px !important;
+}
+.gap-32 {
+  gap: 32px;
+}
+.rounded-10 {
+  border-radius: 10px;
+}
+
+.nav {
+  z-index: 99;
+}
+
+/* dropdown hidden by default */
+.dropdown-menu-custom {
+  position: absolute;
+  left: 0;
+  width: 100%; /* full width */
+  background: white;
+  color: #fff;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-15px);
+  transition: all 0.3s ease;
+  padding: 0px 48px;
+  padding-bottom: 20px;
+  z-index: 1000;
+  top: 90%;
+}
+
+/* jab li hover hoga to dropdown dikhega */
+li:hover .dropdown-menu-custom {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+/* nav background + text color */
+.nav.active-bg {
+  background: white !important;
+}
+
+.nav.active-bg .color {
+  color: #000 !important;
+}
+
+.contactBtn {
+  background-color: #160959 !important;
+  color: #fff !important;
+}
+
+.bg-blue {
+  background-image: radial-gradient(
+    ellipse at 96.36% 83.67%,
+    #578eff 0,
+    #160959 100%
+  );
+}
+
+.h-80 {
+  height: 80px;
+}
+
+.box-contenter {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 10px;
+  border-top: 1px solid #e5e7eb;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 24px;
+  padding-top: 20px;
+  max-width: 1280px;
+}
+
+.max-w-1280 {
+  max-width: 1280px;
+}
+
+.position {
+  position: relative !important;
+  z-index: 99 !important;
+}
+
+.z-99 {
+  z-index: 99;
+}
+.z-89 {
+  z-index: 89;
+}
+
+.mx-auto {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.radius-10 {
+  border-radius: 10px;
+}
+
+.fw-medium {
+  font-weight: 500;
+}
+
+.hvr-bg-blue:hover {
+  background-color: #13409c !important;
+  color: white;
+}
+
+/* Hover dropdown for Services */
+.hover-dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0; /* button se chipka rahe */
+  border-radius: 8px;
+  max-width: 191px;
+}
+
+.hvr-di:hover {
+  background-color: #f3f4f6;
+  color: #13409c;
+}
+
+.py-12 {
+  padding-top: 12px !important;
+  padding-bottom: 12px !important;
+}
+.mb-12 {
+  margin-bottom: 12px !important;
+}
+
+.shadow-none {
+  box-shadow: none;
+}
+
+.accordion {
+  box-shadow: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #000 !important;
+  border-color: #e5e7eb !important;
+  border-radius: 0px !important;
+}
+
+.hov:hover {
+  opacity: 0.8;
+}
+
+.transition {
+  transition: all 0.5s ease-in-out;
+}
+
+.contactBtn {
+  transition: all 0.3s ease;
+}
+.ice-bg {
+  background-color: #160959;
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.ice-next-gen-bg {
+  background-color: #160959; /* Bootstrap blue */
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.e-Mobility-bg {
+  background-color: #160959; /* Bootstrap blue */
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.engines-bg {
+  background-color: #160959; /* Bootstrap blue */
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.generators-bg {
+  background-color: #160959; /* Bootstrap blue */
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.ems-bg {
+  background-color: #160959; /* Bootstrap blue */
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.off-road-bg {
+  background-color: #160959; /* Bootstrap blue */
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.industrial-bg {
+  background-color: #160959; /* Bootstrap blue */
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.rv-bg {
+  background-color: #160959; /* Bootstrap blue */
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.marine-bg {
+  background-color: #160959; /* Bootstrap blue */
+  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+}

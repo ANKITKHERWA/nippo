@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nippon</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+  <link rel="stylesheet" href="./assests/style/style.css" />
+  <link rel="stylesheet" href="./assests/style/media.css" />
+</head>
+
+<body>
+  <nav class="nav position-fixed w-full top-0 z-999 bg-white">
+    <div class="position-relative w-full">
+      <div class="continer ff-aeonik">
+        <div class="py-2 d-flex align-items-center justify-content-between gap-20">
+          <a href="/" class="posiition-relative z-99 ">
+            <img src="./assests/img/svg/blue-logo.svg" alt="logo" class="w-full" />
+          </a>
+
+          <div class="flex item align-items-center">
+            <div class="pb-1 border-b w-full d-lg-flex d-none justify-content-end">
+              <a href="" class="text-black text-decoration-none gap-2 color hov transition fs-16">
+                <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" height="1em"
+                  width="1em" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                </svg>
+                <span>inelcorp@inel.co.in</span>
+              </a>
+            </div>
+            <ul
+              class="list-unstyled m-0 d-lg-flex d-none align-items-center pt-2 gap-row gap-32 justify-content-between flex-wrap">
+              <li>
+                <a href="https://indianippon.com/about-us"
+                  class="text-black text-decoration-none color position hov transition fs-16">About</a>
+              </li>
+              <li>
+                <a href="https://indianippon.com/Products-Solutions"
+                  class="text-black text-decoration-none d-inline-block produ color fs-16 hov transition">
+                  Products & Solutions
+                </a>
+                <div class="dropdown-menu-custom">
+                  <div class="box-contenter">
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=ICE"
+                      class="ice-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">ICE
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=ICE+Next+Gen"
+                      class="ice-next-gen-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">ICE
+                      Next Gen
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=e-Mobility"
+                      class="e-Mobility-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">e-Mobility
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Engines"
+                      class="engines-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">Engines
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Generators"
+                      class="generators-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">Generators
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=EMS"
+                      class="ems-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">EMS
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Off-Road%2F+Tractors"
+                      class="off-road-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">Off-Road/Tractors
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Industrial"
+                      class="industrial-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">Industrial
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=RV"
+                      class="rv-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">RV
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Marine"
+                      class="marine-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none fs-16">Marine
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                  </div>
+                  <div class="max-w-1280 d-flex gap-2 align-items-center fw-medium justify-content-center mx-auto">
+                    <p class="text-black fs-16 m-0 ">
+                      Vehicle Categories
+                    </p>
+                    <a href="https://indianippon.com/Products-Solutions"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none fs-16 hvr-bg-blue">All
+                      Categories</a>
+                    <a href="https://indianippon.com/Products-Solutions?type=vehicle&value=2+Wheeler"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none fs-16 hvr-bg-blue">2
+                      Wheeler</a>
+                    <a href="https://indianippon.com/Products-Solutions?type=vehicle&value=2+Wheeler+Super+Bikes"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none fs-16 hvr-bg-blue">2
+                      Wheeler Super Bikes</a>
+                    <a href="https://indianippon.com/Products-Solutions?type=vehicle&value=E-Mobility"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none fs-16 hvr-bg-blue">E-Mobility</a>
+                    <a href="https://indianippon.com/Products-Solutions?type=vehicle&value=3+Wheeler"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none fs-16 hvr-bg-blue">3
+                      Wheeler</a>
+                  </div>
+                </div>
+              </li>
+              <li>
+                <a href="https://indianippon.com/technology"
+                  class="text-black text-decoration-none color position hov transition fs-16">Technology
+                </a>
+              </li>
+              <li>
+                <a href="https://indianippon.com/investors"
+                  class="text-black text-decoration-none color position hov transition fs-16">Investors
+                </a>
+              </li>
+              <li>
+                <a href="https://indianippon.com/sustainability"
+                  class="text-black text-decoration-none color position hov transition fs-16">Sustainability
+                </a>
+              </li>
+              <li>
+                <a href="https://indianippon.com/aftermarket"
+                  class="text-black text-decoration-none color position hov transition fs-16">Aftermarket
+                </a>
+              </li>
+              <li>
+                <a href="https://indianippon.com/newsroom"
+                  class="text-black text-decoration-none color position hov transition fs-16">Newsroom
+                </a>
+              </li>
+
+              <li class="nav-item hover-dropdown">
+                <a class="nav-link text-black p-0 hov transition fs-16"
+                  href="https://indianippon.com/career">Careers</a>
+                <div class="dropdown-menu clearfix bg-transparent border-0 pt-3">
+                  <ul class="dropdown-menu clearfix py-2">
+                    <li>
+                      <a class="dropdown-item py-2 px-3 hvr-di fs-16"
+                        href="https://indianippon.com/career#the-inel-way">The
+                        INEL Way</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item py-2 px-3 hvr-di text-wrap fs-16"
+                        href="https://indianippon.com/career#inel-leading-ways">INEL : Leading the Ways</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item hvr-di fs-16"
+                        href="https://indianippon.com/career#career-opportunities">Career
+                        Opportunities</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item hvr-di fs-16" href="https://indianippon.com/career#inel-uncovered">INEL
+                        Uncovered</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item hvr-di fs-16" href="https://indianippon.com/career#FAQ">FAQs</a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <a href="https://indianippon.com/contact-us"
+            class="text-black contactBtn bg-white py-2 px-20 rounded-10 text-nowrap text-decoration-none text-black d-lg-flex d-none">Contact
+            Us</a>
+          <div class="d-lg-none d-block">
+            <a class="btn " data-bs-toggle="offcanvas" href="#offcanvasExample" role="button"
+              aria-controls="offcanvasExample">
+              <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                stroke-linejoin="round" class="text-primary" height="1em" width="1em"
+                xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 6h10"></path>
+                <path d="M4 12h16"></path>
+                <path d="M7 12h13"></path>
+                <path d="M4 18h10"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- side bar -->
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasExample" aria-labelledby="offcanvasExampleLabel">
+    <div class="offcanvas-header justify-content-end">
+      <button type="button" class="btn-close text-dark" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body p-3 pt-0">
+      <div class="accordion accordion-flush" id="accordionFlushExample">
+        <ul class="p-0 m-0 list-unstyled d-flex flex-column gap-3">
+          <li>
+            <a href="https://indianippon.com/about-us"
+              class="py-12 border-b-2  text-decoration-none text-black d-block">About</a>
+          </li>
+          <li>
+            <div class="accordion-item">
+              <h2 class="accordion-header p-0" id="flush-headingOne">
+                <button class="accordion-button collapsed p-0 py-12 border-b-2 text-black accordion" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false"
+                  aria-controls="flush-collapseOne">
+                  Products & Solutions
+                </button>
+              </h2>
+              <div id="flush-collapseOne" class="accordion-collapse collapse" aria-labelledby="flush-headingOne"
+                data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body p-0 py-3">
+                  <div class="d-flex flex-column gap-2">
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=ICE"
+                      class="ice-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">ICE
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=ICE+Next+Gen"
+                      class="ice-next-gen-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">ICE
+                      Next Gen
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=e-Mobility"
+                      class="e-Mobility-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">e-Mobility
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Engines"
+                      class="engines-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">Engines
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Generators"
+                      class="generators-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">Generators
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=EMS"
+                      class="ems-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">EMS
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Off-Road%2F+Tractors"
+                      class="off-road-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">Off-Road/Tractors
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Industrial"
+                      class="industrial-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">Industrial
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=RV"
+                      class="rv-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">RV
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                    <a href="https://indianippon.com/Products-Solutions?type=productType&value=Marine"
+                      class="marine-bg p-20 h-80 rounded-2 d-flex align-items-center justify-content-between text-white text-decoration-none">Marine
+                      <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round"
+                        stroke-linejoin="round" class="text-white" height="1em" width="1em"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <line x1="5" y1="12" x2="19" y2="12"></line>
+                        …
+                        <polyline points="12 5 19 12 12 19"></polyline>
+                      </svg>
+                    </a>
+                  </div>
+                  <h1 class="text-black text-14 m-0 fw-medium mt-4 mb-12">
+                    Vehicle Categories
+                  </h1>
+                  <div class="d-flex flex-wrap gap-2">
+                    <a href="https://indianippon.com/Products-Solutions"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none text-14 hvr-bg-blue">All
+                      Categories</a>
+                    <a href="https://indianippon.com/Products-Solutions?type=vehicle&value=2+Wheeler"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none text-14 hvr-bg-blue">2
+                      Wheeler</a>
+                    <a href="https://indianippon.com/Products-Solutions?type=vehicle&value=2+Wheeler+Super+Bikes"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none text-14 hvr-bg-blue">2
+                      Wheeler Super Bikes</a>
+                    <a href="https://indianippon.com/Products-Solutions?type=vehicle&value=E-Mobility"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none text-14 hvr-bg-blue">E-Mobility</a>
+                    <a href="https://indianippon.com/Products-Solutions?type=vehicle&value=3+Wheeler"
+                      class="text-balck-light bg-white py-2 px-3 border-blue radius-10 d-inline-block text-decoration-none text-14 hvr-bg-blue">3
+                      Wheeler</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <a href="https://indianippon.com/technology"
+              class="py-12 border-b-2 text-decoration-none text-black d-block">Technology</a>
+          </li>
+          <li>
+            <a href="https://indianippon.com/investors"
+              class="py-12 border-b-2 text-decoration-none text-black d-block">Investors</a>
+          </li>
+          <li>
+            <a href="https://indianippon.com/sustainability"
+              class="py-12 border-b-2 text-decoration-none text-black d-block">Sustainability</a>
+          </li>
+          <li>
+            <a href="https://indianippon.com/aftermarket"
+              class="py-12 border-b-2 text-decoration-none text-black d-block">Aftermarket</a>
+          </li>
+          <li>
+            <a href="https://indianippon.com/newsroom"
+              class="py-12 border-b-2 text-decoration-none text-black d-block">Newsroom</a>
+          </li>
+          <li>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="flush-headingTwo">
+                <button class="accordion-button collapsed p-0 py-12 border-b text-black accordion" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false"
+                  aria-controls="flush-collapseTwo">
+                  Careers
+                </button>
+              </h2>
+              <div id="flush-collapseTwo" class="accordion-collapse collapse" aria-labelledby="flush-headingTwo"
+                data-bs-parent="#accordionFlushExample">
+                <div class="accordion-body p-0 py-2">
+                  <ul class="py-2 list-unstyled">
+                    <li>
+                      <a class="py-12 dropdown-item px-2 hvr-di text-decoration-none border-b"
+                        href="https://indianippon.com/career#the-inel-way">The INEL Way</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item py-12 px-2 hvr-di text-wrap border-b"
+                        href="https://indianippon.com/career#inel-leading-ways">INEL : Leading the Ways</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item hvr-di py-12 px-2 border-b"
+                        href="https://indianippon.com/career#career-opportunities">Career Opportunities</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item hvr-di py-12 px-2 border-b"
+                        href="https://indianippon.com/career#inel-uncovered">INEL Uncovered</a>
+                    </li>
+                    <li>
+                      <a class="dropdown-item hvr-di py-12 px-2 border-b"
+                        href="https://indianippon.com/career#FAQ">FAQs</a>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li class="w-100 list-unstyled mt-3">
+            <a href="https://indianippon.com/contact-us"
+              class="d-block w-100 text-black contactBtn bg-white py-2 px-3 rounded-10  text-decoration-none">
+              Contact Us
+              <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" class="ms-2"
+                height="20" width="20" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M18.25 15.5a.75.75 0 0 1-.75-.75V7.56L7.28 17.78a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L16.44 6.5H9.25a.75.75 0 0 1 0-1.5h9a.75.75 0 0 1 .75.75v9a.75.75 0 0 1-.75.75Z">
+                </path>
+              </svg>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+    </div>
+  </div>
+</body>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+  integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+  integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF" crossorigin="anonymous"></script>
+
+</html>
