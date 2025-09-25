@@ -11,11 +11,12 @@
 
 @font-face {
   font-family: 'Aeonik';
-  src: url('/assests/font/AeonikTRIAL-Regular.otf') format('otf'),
-    url('fonts/Aeonik.woff') format('woff');
+  src: url('/assests/font/AeonikTRIAL-Regular.otf') format('opentype'),
+    url('/assests/font/Aeonik.woff') format('woff');
   font-weight: normal;
   font-style: normal;
 }
+
 body {
   font-family: 'Aeonik', sans-serif;
   margin: 0;
