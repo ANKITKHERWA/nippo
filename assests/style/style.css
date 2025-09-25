@@ -16,6 +16,9 @@
   font-weight: normal;
   font-style: normal;
 }
+.logo {
+  max-width: 216px;
+}
 
 body {
   font-family: 'Aeonik', sans-serif;
@@ -32,7 +35,7 @@ body {
   color: #ffffff !important;
 }
 .text-black {
-  color: #000000;
+  color: #000000 !important;
 }
 .text-balck-light {
   color: #374151;
@@ -46,7 +49,7 @@ body {
 }
 
 .border-b {
-  border-bottom: 1.5px solid #13409c;
+  border-bottom: 1px solid #13409c;
 }
 .border-b-2 {
   border-bottom: 1.5px solid #60646d29;
@@ -59,7 +62,7 @@ body {
 }
 /* padding */
 .px-20 {
-  padding: 8px 20px;
+  padding: 9px 20.9px;
 }
 .p-20 {
   padding: 20px;
@@ -77,7 +80,9 @@ body {
 .rounded-10 {
   border-radius: 10px;
 }
-
+.opecty-9 {
+  opacity: 0.9;
+}
 .nav {
   z-index: 99;
 }
@@ -96,7 +101,7 @@ body {
   padding: 0px 48px;
   padding-bottom: 20px;
   z-index: 1000;
-  top: 90%;
+  top: 83%;
 }
 
 /* jab li hover hoga to dropdown dikhega */
@@ -142,7 +147,7 @@ li:hover .dropdown-menu-custom {
   margin-right: auto;
   margin-bottom: 24px;
   padding-top: 20px;
-  max-width: 1280px;
+  max-width: 1436px;
 }
 
 .max-w-1280 {
@@ -155,7 +160,7 @@ li:hover .dropdown-menu-custom {
 }
 
 .z-99 {
-  z-index: 99;
+  z-index: 99999 !important;
 }
 .z-89 {
   z-index: 89;
@@ -199,7 +204,9 @@ li:hover .dropdown-menu-custom {
 .mb-12 {
   margin-bottom: 12px !important;
 }
-
+.p-20 {
+  padding: 8px 20px !important;
+}
 .shadow-none {
   box-shadow: none;
 }
@@ -224,73 +231,101 @@ li:hover .dropdown-menu-custom {
 .contactBtn {
   transition: all 0.3s ease;
 }
+.bg-grideint {
+  background: radial-gradient(circle, #578eff 0%, #160959 100%) !important;
+}
 .ice-bg {
-  background-color: #160959;
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  opacity: 0.2;
+  inset: 0;
+  background-image: url('./../../assests/img/png/ev-scooter.png');
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
 }
 .ice-next-gen-bg {
-  background-color: #160959; /* Bootstrap blue */
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  background-image: url('./../../assests/img/png/ice-next-gen.png');
+  opacity: 0.2;
+  inset: 0;
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
 }
 .e-Mobility-bg {
-  background-color: #160959; /* Bootstrap blue */
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  background-image: url('./../../assests/img/png/e-mobility.png');
+  opacity: 0.2;
+  inset: 0;
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
 }
 .engines-bg {
-  background-color: #160959; /* Bootstrap blue */
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  background-image: url('./../../assests/img/png/engines.png');
+  opacity: 0.2;
+  inset: 0;
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
 }
 .generators-bg {
-  background-color: #160959; /* Bootstrap blue */
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  background-image: url('./../../assests/img/png/generators.png');
+  opacity: 0.2;
+  inset: 0;
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
 }
 .ems-bg {
-  background-color: #160959; /* Bootstrap blue */
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  background-image: url('./../../assests/img/png/ems.png');
+  opacity: 0.2;
+  inset: 0;
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
 }
 .off-road-bg {
-  background-color: #160959; /* Bootstrap blue */
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  background-image: url('./../../assests/img/png/off-road.png');
+  opacity: 0.2;
+  inset: 0;
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
 }
 .industrial-bg {
-  background-color: #160959; /* Bootstrap blue */
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  background-image: url('./../../assests/img/png/industrial.png');
+  opacity: 0.2;
+  inset: 0;
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
 }
 .rv-bg {
-  background-color: #160959; /* Bootstrap blue */
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  background-image: url('./../../assests/img/png/rv.png');
+  opacity: 0.2;
+  inset: 0;
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
 }
 .marine-bg {
-  background-color: #160959; /* Bootstrap blue */
-  background-image: url('/assests/img/png/ev-scooter.png'); /* apni image ka path */
-  background-size: contain;
-  background-position: center;
+  background-image: url('./../../assests/img/png/marine.png');
+  opacity: 0.2;
+  inset: 0;
+  background-size: 50%;
+  background-position: top;
   background-repeat: no-repeat;
+}
+.accordion-button::after {
+  flex-shrink: 0;
+  width: 14px;
+  height: 14px;
+  margin-left: auto;
+  content: '';
+  background-repeat: no-repeat;
+  background-size: 14px;
+  transition: transform 0.2s ease-in-out;
+}
+.btn-close {
+  width: 24px;
+  height: 24px;
+  background-size: 14px;
 }
